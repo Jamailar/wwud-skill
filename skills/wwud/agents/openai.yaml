@@ -1,0 +1,4 @@
+interface:
+  display_name: "WWUD"
+  short_description: "Decide in the user's style"
+  default_prompt: "Use $wwud to infer what the user would choose and produce an auditable decision."
